@@ -385,3 +385,9 @@ Flags: Twemoji Country Flags (code MIT, graphics [Twemoji](https://github.com/tw
 so flags also show on Windows. Borders: [Natural Earth](https://www.naturalearthdata.com) 1:110m and 1:50m,
 public domain. Night texture: [NASA Earth Observatory, Black Marble 2016](https://earthobservatory.nasa.gov/features/NightLights)
 (Suomi NPP VIIRS), public domain.
+
+---
+
+<p align="center">
+  <a href="https://ko-fi.com/professorquantumuniverse"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" height="30"></a>
+</p>
